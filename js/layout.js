@@ -12,35 +12,35 @@ const HEADER_HTML = /*html*/ `
     </a>
 
     <nav class="nav__menu" aria-label="Primary">
-      <!-- PRODUCTS -->
+      <!-- PRODUCTS — all product/feature links → feature page -->
       <div class="has-mega">
         <button class="nav__link" aria-expanded="false">Products <i class="caret"></i></button>
         <div class="mega">
           <div class="mega__grid mega__grid--products">
             <div class="mega__col">
               <span class="mega__head">Review Management Goals</span>
-              <a href="#">Review Monitoring</a>
-              <a href="#">Review Analytics</a>
-              <a href="#">Review Responding</a>
+              <a href="/pages/readvisor.html">Review Monitoring</a>
+              <a href="/pages/readvisor.html">Review Analytics</a>
+              <a href="/pages/readvisor.html">Review Responding</a>
             </div>
             <div class="mega__col">
               <span class="mega__head">Top Features</span>
               <a href="/pages/readvisor.html">re:Advisor</a>
-              <a href="#">re:Score</a>
-              <a href="#">Review Widgets</a>
-              <a href="#">Benchmarking</a>
-              <a href="#">Response Templates</a>
-              <a href="#">AI Responses</a>
-              <a href="#">Certificates</a>
-              <a href="#">Opening Hours</a>
+              <a href="/pages/readvisor.html">re:Score</a>
+              <a href="/pages/readvisor.html">Review Widgets</a>
+              <a href="/pages/readvisor.html">Benchmarking</a>
+              <a href="/pages/readvisor.html">Response Templates</a>
+              <a href="/pages/readvisor.html">AI Responses</a>
+              <a href="/pages/readvisor.html">Certificates</a>
+              <a href="/pages/readvisor.html">Opening Hours</a>
             </div>
             <div class="mega__col">
               <span class="mega__head">IWantTo.Review</span>
-              <a href="#">Overview</a>
-              <a href="#">aleno Integration</a>
-              <a href="#">Leat Integration</a>
+              <a href="/pages/readvisor.html">Overview</a>
+              <a href="/pages/readvisor.html">aleno Integration</a>
+              <a href="/pages/readvisor.html">Leat Integration</a>
             </div>
-            <a class="mega__promo" href="#">
+            <a class="mega__promo" href="/pages/readvisor.html">
               <span class="mega__promo-tag">Integrations</span>
               <p>re:spondelligent provides integrations with reservation systems, business intelligence software, and email services.</p>
               <span class="mega__promo-link">Read more →</span>
@@ -49,28 +49,28 @@ const HEADER_HTML = /*html*/ `
         </div>
       </div>
 
-      <!-- SOLUTIONS -->
+      <!-- SOLUTIONS — all solution/customer links → solution page -->
       <div class="has-mega">
         <button class="nav__link" aria-expanded="false">Solutions <i class="caret"></i></button>
         <div class="mega">
           <div class="mega__grid mega__grid--solutions">
             <div class="mega__col">
               <span class="mega__head">Restaurants</span>
-              <a href="#">Restaurant Chains</a>
-              <a href="#">Ambitious Restaurants</a>
-              <a href="#">Hotel Restaurants</a>
+              <a href="/pages/hotels.html">Restaurant Chains</a>
+              <a href="/pages/hotels.html">Ambitious Restaurants</a>
+              <a href="/pages/hotels.html">Hotel Restaurants</a>
             </div>
             <div class="mega__col">
               <span class="mega__head">Hospitality</span>
               <a href="/pages/hotels.html">Hotels</a>
-              <a href="#">Guest Houses</a>
-              <a href="#">Campings</a>
+              <a href="/pages/hotels.html">Guest Houses</a>
+              <a href="/pages/hotels.html">Campings</a>
             </div>
             <div class="mega__col">
               <span class="mega__head">Retail &amp; Services</span>
-              <a href="#">Chain Stores</a>
+              <a href="/pages/hotels.html">Chain Stores</a>
             </div>
-            <a class="mega__promo" href="/pages/compare-trustyou.html">
+            <a class="mega__promo" href="/pages/guide-delete-google-review.html">
               <span class="mega__promo-tag">Success Stories</span>
               <p>re:spondelligent helped Vapiano improve ratings, increase review volume, and ensure consistent, high-quality responses across international markets.</p>
               <span class="mega__promo-link">Read more →</span>
@@ -79,42 +79,42 @@ const HEADER_HTML = /*html*/ `
         </div>
       </div>
 
-      <!-- RESOURCES -->
+      <!-- RESOURCES — articles → guide page, comparisons → compare page -->
       <div class="has-mega">
         <button class="nav__link" aria-expanded="false">Resources <i class="caret"></i></button>
         <div class="mega">
           <div class="mega__grid mega__grid--resources">
             <div class="mega__col">
               <span class="mega__head">Resources</span>
-              <a href="#"><b>Studies</b></a>
-              <a href="#">Men complain, women recommend.</a>
-              <a href="#">Gastro WebReview 2024 🇦🇪</a>
-              <a href="#" class="mega__all">All Studies →</a>
+              <a href="/pages/guide-delete-google-review.html"><b>Studies</b></a>
+              <a href="/pages/guide-delete-google-review.html">Men complain, women recommend.</a>
+              <a href="/pages/guide-delete-google-review.html">Gastro WebReview 2024 🇦🇪</a>
+              <a href="/pages/guide-delete-google-review.html" class="mega__all">All Studies →</a>
             </div>
             <div class="mega__col">
               <span class="mega__head">Success Stories</span>
-              <a href="#">Vapiano Global</a>
-              <a href="#">Familie Wiesner Gastronomie</a>
-              <a href="#" class="mega__all">All Success Stories →</a>
+              <a href="/pages/guide-delete-google-review.html">Vapiano Global</a>
+              <a href="/pages/guide-delete-google-review.html">Familie Wiesner Gastronomie</a>
+              <a href="/pages/guide-delete-google-review.html" class="mega__all">All Success Stories →</a>
               <span class="mega__head" style="margin-top:18px">Interviews</span>
-              <a href="#">Hotel Sacher Wien</a>
-              <a href="#">aleno</a>
+              <a href="/pages/guide-delete-google-review.html">Hotel Sacher Wien</a>
+              <a href="/pages/guide-delete-google-review.html">aleno</a>
             </div>
             <div class="mega__col">
               <span class="mega__head">Industry Expertise</span>
-              <a href="#"><b>Guides</b></a>
-              <a href="#">Google Business Profile</a>
+              <a href="/pages/guide-delete-google-review.html"><b>Guides</b></a>
+              <a href="/pages/guide-delete-google-review.html">Google Business Profile</a>
               <a href="/pages/guide-delete-google-review.html">How to Delete a Google Review</a>
-              <a href="#" class="mega__all">All Guides →</a>
+              <a href="/pages/guide-delete-google-review.html" class="mega__all">All Guides →</a>
             </div>
             <div class="mega__col">
               <span class="mega__head">Expert Tips</span>
-              <a href="#">Online Reputation Management</a>
-              <a href="#">How to Collect Guest Data</a>
-              <a href="#" class="mega__all">All Articles →</a>
+              <a href="/pages/guide-delete-google-review.html">Online Reputation Management</a>
+              <a href="/pages/guide-delete-google-review.html">How to Collect Guest Data</a>
+              <a href="/pages/guide-delete-google-review.html" class="mega__all">All Articles →</a>
               <span class="mega__head" style="margin-top:18px">Comparisons</span>
               <a href="/pages/compare-trustyou.html">vs TrustYou</a>
-              <a href="#">vs Yext</a>
+              <a href="/pages/compare-trustyou.html">vs Yext</a>
             </div>
           </div>
         </div>
@@ -135,15 +135,15 @@ const HEADER_HTML = /*html*/ `
   <!-- MOBILE -->
   <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
     <details><summary>Products</summary>
-      <a href="/pages/readvisor.html">re:Advisor</a><a href="#">re:Score</a><a href="#">Review Widgets</a>
-      <a href="#">Benchmarking</a><a href="#">AI Responses</a><a href="#">Integrations</a>
+      <a href="/pages/readvisor.html">re:Advisor</a><a href="/pages/readvisor.html">re:Score</a><a href="/pages/readvisor.html">Review Widgets</a>
+      <a href="/pages/readvisor.html">Benchmarking</a><a href="/pages/readvisor.html">AI Responses</a><a href="/pages/readvisor.html">Integrations</a>
     </details>
     <details><summary>Solutions</summary>
-      <a href="/pages/hotels.html">Hotels</a><a href="#">Restaurant Chains</a><a href="#">Hotel Restaurants</a><a href="#">Chain Stores</a>
+      <a href="/pages/hotels.html">Hotels</a><a href="/pages/hotels.html">Restaurant Chains</a><a href="/pages/hotels.html">Hotel Restaurants</a><a href="/pages/hotels.html">Chain Stores</a>
     </details>
     <details><summary>Resources</summary>
       <a href="/pages/guide-delete-google-review.html">Guides</a><a href="/pages/compare-trustyou.html">Comparisons</a>
-      <a href="#">Studies</a><a href="#">Success Stories</a><a href="#">Interviews</a><a href="#">Expert Tips</a>
+      <a href="/pages/guide-delete-google-review.html">Studies</a><a href="/pages/guide-delete-google-review.html">Success Stories</a><a href="/pages/guide-delete-google-review.html">Interviews</a><a href="/pages/guide-delete-google-review.html">Expert Tips</a>
     </details>
     <a href="/pages/pricing.html">Pricing</a>
     <a href="/pages/pricing.html" class="btn btn--primary">Free Trial</a>
@@ -166,31 +166,31 @@ const FOOTER_HTML = /*html*/ `
     <div class="footer__cols">
       <div class="footer__col">
         <h4>Goals</h4>
-        <a href="#">Review Monitoring</a><a href="#">Review Analytics</a><a href="#">Review Responding</a>
+        <a href="/pages/readvisor.html">Review Monitoring</a><a href="/pages/readvisor.html">Review Analytics</a><a href="/pages/readvisor.html">Review Responding</a>
       </div>
       <div class="footer__col">
         <h4>Top Features</h4>
-        <a href="/pages/readvisor.html">re:Advisor</a><a href="#">re:Score</a><a href="#">Review Widgets</a>
-        <a href="#">Benchmarking</a><a href="#">Response Templates</a><a href="#">AI-Responses</a>
-        <a href="#">Certificates</a><a href="#">Opening Hours</a>
+        <a href="/pages/readvisor.html">re:Advisor</a><a href="/pages/readvisor.html">re:Score</a><a href="/pages/readvisor.html">Review Widgets</a>
+        <a href="/pages/readvisor.html">Benchmarking</a><a href="/pages/readvisor.html">Response Templates</a><a href="/pages/readvisor.html">AI-Responses</a>
+        <a href="/pages/readvisor.html">Certificates</a><a href="/pages/readvisor.html">Opening Hours</a>
       </div>
       <div class="footer__col">
         <h4>Customers</h4>
-        <a href="#">Restaurant Groups</a><a href="#">Single Restaurants</a><a href="#">Hotel Restaurants</a>
-        <a href="/pages/hotels.html">Hotels</a><a href="#">Guest Houses</a><a href="#">Campsites</a><a href="#">Chain Stores</a>
+        <a href="/pages/hotels.html">Restaurant Groups</a><a href="/pages/hotels.html">Single Restaurants</a><a href="/pages/hotels.html">Hotel Restaurants</a>
+        <a href="/pages/hotels.html">Hotels</a><a href="/pages/hotels.html">Guest Houses</a><a href="/pages/hotels.html">Campsites</a><a href="/pages/hotels.html">Chain Stores</a>
       </div>
       <div class="footer__col">
         <h4>IWantTo.Review</h4>
-        <a href="#">Overview</a><a href="#">aleno Integration</a><a href="#">Leat Integration</a>
+        <a href="/pages/readvisor.html">Overview</a><a href="/pages/readvisor.html">aleno Integration</a><a href="/pages/readvisor.html">Leat Integration</a>
         <h4 style="margin-top:22px">Resources</h4>
-        <a href="#">Studies</a><a href="#">Success Stories</a><a href="#">Interviews</a>
-        <a href="/pages/guide-delete-google-review.html">Guides</a><a href="#">Expert Tips</a>
-        <a href="/pages/compare-trustyou.html">Comparisons</a><a href="#">Integrations</a>
+        <a href="/pages/guide-delete-google-review.html">Studies</a><a href="/pages/guide-delete-google-review.html">Success Stories</a><a href="/pages/guide-delete-google-review.html">Interviews</a>
+        <a href="/pages/guide-delete-google-review.html">Guides</a><a href="/pages/guide-delete-google-review.html">Expert Tips</a>
+        <a href="/pages/compare-trustyou.html">Comparisons</a><a href="/pages/readvisor.html">Integrations</a>
       </div>
       <div class="footer__col">
         <h4>Company</h4>
-        <a href="#">About us</a><a href="/pages/pricing.html">Pricing</a><a href="#">Career</a>
-        <a href="#">Referral</a><a href="#">Legal</a><a href="#">Media</a>
+        <a href="/index.html">About us</a><a href="/pages/pricing.html">Pricing</a><a href="/index.html">Career</a>
+        <a href="/index.html">Referral</a><a href="/index.html">Legal</a><a href="/index.html">Media</a>
       </div>
     </div>
   </div>
@@ -205,7 +205,7 @@ const FOOTER_HTML = /*html*/ `
   </div>
   <div class="container footer__bottom">
     <span>© <span id="year"></span> All rights reserved re:spondelligent LLC, Switzerland</span>
-    <nav class="footer__legal"><a href="#">Sitemap</a><a href="#">Legal</a><a href="#">Support</a></nav>
+    <nav class="footer__legal"><a href="/index.html">Sitemap</a><a href="/index.html">Legal</a><a href="/index.html">Support</a></nav>
   </div>
 </footer>`;
 
