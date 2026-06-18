@@ -1,0 +1,7 @@
+services:
+  relanding:
+    build: .
+    container_name: relanding-web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8081:80"
