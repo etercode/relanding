@@ -1,4 +1,8 @@
 /* ============ Landing-only hero animations (generic stuff is in layout.js) ============ */
+// Pull in the shared header/footer/nav layout so the homepage runs it too.
+// (When bundled, this guarantees layout.js executes; on its own it's a no-op import.)
+import './layout.js';
+
 const reduceM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 if (window.gsap && !reduceM) {
